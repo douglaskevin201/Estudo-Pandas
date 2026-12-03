@@ -1,2 +1,2 @@
-# Estudo-Panda
+# Estudo-Pandas
 
